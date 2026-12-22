@@ -1,0 +1,39 @@
+# Dane surowe z GEO (ok. 470 MB, do pobrania z GSE218936, patrz README)
+input/
+*.mtx
+*.mtx.gz
+*.h5
+*.h5ad
+*.loom
+*.tar.gz
+
+# Wyniki (ok. 4,6 GB); w repozytorium zostaje tylko raport HTML
+output/*
+!output/report.html
+
+# Logi, środowiska Conda i metadane tworzone przez Snakemake
+log/
+.snakemake/
+
+# Pliki PDF (m.in. praca dyplomowa) i dokumenty prywatne
+*.pdf
+*.docx
+
+# Python i Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Wygenerowany schemat reguł
+rulegraph.svg
+dag.svg
+
+# Edytory i system
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Prezentacja i tekst wystąpienia (tylko lokalnie)
+*.pptx
+tekst_prezentacji*.md

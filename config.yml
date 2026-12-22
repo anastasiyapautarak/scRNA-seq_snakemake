@@ -1,0 +1,33 @@
+datadir: input
+
+sex:
+  '040522': F
+  '050322': M
+
+min_genes: 200 # minimalna liczba genów w komórce np. puste krople, szum
+max_genes: 4000 # maksymalna liczba genów w komórce np. dublety
+max_mt: 10 # maksymalny odsetek odczytów z genów mitochondrialnych
+max_hb: 5 # maksymalny odsetek odczytów z genów hemoglobiny
+
+#merge_normalize: normalizacja i wybór genów o wysokiej zmienności
+target_sum: 10000
+hvg_min_mean: 0.0125
+hvg_max_mean: 3
+hvg_min_disp: 0.5
+
+celltypist_model: Immune_All_Low.pkl
+
+n_neighbors: 15
+n_pcs: 40
+
+cluster_methods: [leiden, louvain]
+resolutions: [0.3, 0.5, 0.8, 1.0]
+
+top_n: 100
+expr_min_cells: 5
+
+go_gene_sets: GO_Biological_Process_2023
+go_fdr: 0.05
+
+jaccard_threshold: 0.05
+jaccard_min_cells: 15

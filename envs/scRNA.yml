@@ -1,0 +1,29 @@
+name: scRNA
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11.*
+  # Analiza scRNA-seq
+  - scanpy=1.11.*
+  - anndata=0.12.*
+  - numpy=2.4.*
+  - scipy=1.16.*
+  - pandas=2.3.*
+  # Wykresy
+  - matplotlib=3.11.*
+  - seaborn=0.13.*
+  # Graf, klasteryzacja (Leiden, Louvain) i UMAP
+  - python-igraph=0.11.*
+  - leidenalg=0.10.*
+  - louvain=0.8.*
+  # umap-learn 0.6 i pynndescent 0.8 nie działają ze scanpy 1.11
+  # (pynndescent 0.8 zwraca csr_array bez metody getnnz)
+  - umap-learn=0.5.*
+  - pynndescent=0.5.*
+  # setuptools<71 wymagane przez pakiet louvain (używa pkg_resources)
+  - setuptools=70.*
+  # Adnotacja typów komórek
+  - celltypist=1.7.*
+  # Gene Ontology (Enrichr)
+  - gseapy=1.3.*
